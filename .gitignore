@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+*.csv
+*.npy
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Oo]bj/
+[Mm]emoryCaptures/
+Assets/AssetStoreTools*
+*.csproj
+*.sln
+*.unityproj
+.vs/
+*.user
+.idea/
