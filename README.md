@@ -11,13 +11,15 @@ Unity 송신 스크립트는 두 가지 버전이 제공됩니다:
 
 1) 파일/폴더 구조
 -----------------
-unity-python-streaming/
+```
+unity-python-streaming/ 
  ├─ python/
  │   ├─ server.py
  │   └─ requirements.txt
  └─ unity/
      ├─ CameraStreamer_v1.cs
      └─ CameraStreamer_v2.cs
+```
 
 
 2) 요구 사항
@@ -143,13 +145,15 @@ Two Unity sender scripts:
 
 Folder Structure
 ----------------
-unity-python-streaming/
+```
+unity-python-streaming/ 
  ├─ python/
  │   ├─ server.py
  │   └─ requirements.txt
  └─ unity/
      ├─ CameraStreamer_v1.cs
      └─ CameraStreamer_v2.cs
+```
 
 Requirements
 ------------
